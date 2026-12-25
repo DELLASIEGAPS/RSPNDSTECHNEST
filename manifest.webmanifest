@@ -1,0 +1,18 @@
+{
+  "name": "CRM RSPNDS",
+  "short_name": "RSPNDS",
+  "description": "CRM RSPNDS et agents CV",
+  "start_url": "/RSPNDSTECHNEST/",
+  "scope": "/RSPNDSTECHNEST/",
+  "display": "standalone",
+  "background_color": "#f7f8fa",
+  "theme_color": "#242424",
+  "icons": [
+    {
+      "src": "/RSPNDSTECHNEST/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
